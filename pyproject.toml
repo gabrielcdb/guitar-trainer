@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "guitar-trainer"
+version = "1.0.0"
+description = "Guitar karaoke trainer: plays along with you, listens through the mic and scores chords, arpeggios and strumming with live FFT analysis."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "gabrielcdb" }]
+requires-python = ">=3.10"
+keywords = ["guitar", "music", "fft", "pitch-detection", "pygame", "karaoke", "tuner"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Environment :: MacOS X",
+    "Environment :: Win32 (MS Windows)",
+    "Environment :: X11 Applications",
+    "Topic :: Multimedia :: Sound/Audio :: Analysis",
+    "Topic :: Games/Entertainment",
+]
+dependencies = [
+    "numpy>=1.24",
+    "pygame-ce>=2.4",
+    "sounddevice>=0.4.6",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-cov>=5", "ruff>=0.6"]
+tools = ["pillow>=10"]
+
+[project.scripts]
+guitar-trainer = "guitar_trainer.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+guitar_trainer = ["chords.json"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "RUF"]
+# RUF001/RUF003: typographic characters (‹ › × −) are deliberate in UI strings and comments
+ignore = ["RUF001", "RUF003", "RUF046", "B905", "SIM108"]
+
+[tool.ruff.lint.per-file-ignores]
+# numpy-style math names (N, P, L, W...) and short loop names are kept from the DSP code
+"tests/**" = ["B018"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -m 'not hardware'"
+markers = ["hardware: needs a real microphone / audio device (deselected by default; run with -m hardware)"]
+filterwarnings = ["ignore::DeprecationWarning:sounddevice"]
