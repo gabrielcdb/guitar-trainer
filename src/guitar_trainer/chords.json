@@ -1,0 +1,3105 @@
+{
+ "A#": {
+  "frets": [
+   -1,
+   1,
+   3,
+   3,
+   3,
+   1
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 1,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "A#11": {
+  "frets": [
+   -1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 1,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "A#13": {
+  "frets": [
+   6,
+   -1,
+   6,
+   5,
+   3,
+   3
+  ],
+  "base": 2,
+  "source": "chart"
+ },
+ "A#5": {
+  "frets": [
+   -1,
+   1,
+   3,
+   3,
+   -1,
+   -1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "A#6": {
+  "frets": [
+   -1,
+   1,
+   3,
+   3,
+   3,
+   3
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "A#7": {
+  "frets": [
+   -1,
+   1,
+   3,
+   1,
+   3,
+   1
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 1,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "A#7sus4": {
+  "frets": [
+   -1,
+   1,
+   3,
+   1,
+   4,
+   1
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 1,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "A#9": {
+  "frets": [
+   -1,
+   1,
+   0,
+   1,
+   1,
+   -1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "A#Maj7": {
+  "frets": [
+   -1,
+   1,
+   3,
+   2,
+   3,
+   1
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 1,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "A#add9": {
+  "frets": [
+   -1,
+   1,
+   3,
+   3,
+   1,
+   1
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 1,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "A#aug": {
+  "frets": [
+   6,
+   5,
+   4,
+   3,
+   -1,
+   -1
+  ],
+  "base": 2,
+  "source": "chart"
+ },
+ "A#dim": {
+  "frets": [
+   -1,
+   1,
+   2,
+   0,
+   2,
+   -1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "A#m": {
+  "frets": [
+   -1,
+   1,
+   3,
+   3,
+   2,
+   1
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 1,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "A#m6": {
+  "frets": [
+   6,
+   8,
+   8,
+   6,
+   8,
+   6
+  ],
+  "base": 5,
+  "source": "chart",
+  "barre": {
+   "fret": 6,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "A#m7": {
+  "frets": [
+   -1,
+   1,
+   3,
+   1,
+   2,
+   1
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 1,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "A#m7b5": {
+  "frets": [
+   -1,
+   1,
+   2,
+   1,
+   2,
+   -1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "A#m9": {
+  "frets": [
+   6,
+   8,
+   6,
+   6,
+   6,
+   8
+  ],
+  "base": 5,
+  "source": "chart",
+  "barre": {
+   "fret": 6,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "A#sus2": {
+  "frets": [
+   -1,
+   1,
+   3,
+   3,
+   1,
+   1
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 1,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "A#sus4": {
+  "frets": [
+   -1,
+   1,
+   3,
+   3,
+   4,
+   1
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 1,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "A": {
+  "frets": [
+   -1,
+   0,
+   2,
+   2,
+   2,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "A11": {
+  "frets": [
+   -1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "A13": {
+  "frets": [
+   -1,
+   0,
+   5,
+   4,
+   2,
+   2
+  ],
+  "base": 2,
+  "source": "chart"
+ },
+ "A5": {
+  "frets": [
+   -1,
+   0,
+   2,
+   2,
+   -1,
+   -1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "A6": {
+  "frets": [
+   -1,
+   0,
+   2,
+   2,
+   2,
+   2
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "A7": {
+  "frets": [
+   -1,
+   0,
+   2,
+   0,
+   2,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "A7sus4": {
+  "frets": [
+   -1,
+   0,
+   2,
+   0,
+   3,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "A9": {
+  "frets": [
+   -1,
+   0,
+   2,
+   4,
+   2,
+   3
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "AMaj7": {
+  "frets": [
+   -1,
+   0,
+   2,
+   1,
+   2,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Aadd9": {
+  "frets": [
+   -1,
+   0,
+   2,
+   4,
+   2,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Aaug": {
+  "frets": [
+   -1,
+   0,
+   3,
+   2,
+   2,
+   1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Adim": {
+  "frets": [
+   5,
+   -1,
+   4,
+   5,
+   4,
+   -1
+  ],
+  "base": 3,
+  "source": "chart"
+ },
+ "Am": {
+  "frets": [
+   -1,
+   0,
+   2,
+   2,
+   1,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Am6": {
+  "frets": [
+   -1,
+   0,
+   2,
+   2,
+   1,
+   2
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Am7": {
+  "frets": [
+   -1,
+   0,
+   2,
+   0,
+   1,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Am7b5": {
+  "frets": [
+   -1,
+   0,
+   1,
+   0,
+   1,
+   -1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Am9": {
+  "frets": [
+   5,
+   3,
+   5,
+   4,
+   -1,
+   -1
+  ],
+  "base": 2,
+  "source": "chart"
+ },
+ "Asus2": {
+  "frets": [
+   -1,
+   0,
+   2,
+   2,
+   0,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Asus4": {
+  "frets": [
+   -1,
+   0,
+   2,
+   2,
+   3,
+   -1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "B": {
+  "frets": [
+   -1,
+   2,
+   4,
+   4,
+   4,
+   2
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 2,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "B11": {
+  "frets": [
+   -1,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 2,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "B13": {
+  "frets": [
+   7,
+   -1,
+   7,
+   6,
+   4,
+   4
+  ],
+  "base": 3,
+  "source": "chart"
+ },
+ "B5": {
+  "frets": [
+   -1,
+   2,
+   4,
+   4,
+   -1,
+   -1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "B6": {
+  "frets": [
+   -1,
+   2,
+   1,
+   1,
+   0,
+   2
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "B7": {
+  "frets": [
+   -1,
+   2,
+   1,
+   2,
+   0,
+   2
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "B7sus4": {
+  "frets": [
+   -1,
+   2,
+   2,
+   2,
+   0,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "B9": {
+  "frets": [
+   -1,
+   2,
+   1,
+   2,
+   2,
+   -1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "BMaj7": {
+  "frets": [
+   -1,
+   2,
+   4,
+   3,
+   4,
+   2
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 2,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "Badd9": {
+  "frets": [
+   -1,
+   2,
+   4,
+   4,
+   2,
+   2
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 2,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "Baug": {
+  "frets": [
+   7,
+   6,
+   5,
+   0,
+   0,
+   -1
+  ],
+  "base": 4,
+  "source": "chart"
+ },
+ "Bdim": {
+  "frets": [
+   -1,
+   2,
+   3,
+   1,
+   3,
+   -1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Bm": {
+  "frets": [
+   -1,
+   2,
+   4,
+   4,
+   3,
+   2
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 2,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "Bm6": {
+  "frets": [
+   -1,
+   2,
+   0,
+   1,
+   0,
+   -1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Bm7": {
+  "frets": [
+   -1,
+   2,
+   0,
+   2,
+   0,
+   2
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Bm7b5": {
+  "frets": [
+   -1,
+   2,
+   3,
+   2,
+   3,
+   -1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Bm9": {
+  "frets": [
+   -1,
+   2,
+   0,
+   2,
+   2,
+   -1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Bsus2": {
+  "frets": [
+   -1,
+   2,
+   4,
+   4,
+   2,
+   2
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 2,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "Bsus4": {
+  "frets": [
+   -1,
+   2,
+   4,
+   4,
+   5,
+   2
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 2,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "C#13": {
+  "frets": [
+   -1,
+   4,
+   3,
+   4,
+   4,
+   6
+  ],
+  "base": 2,
+  "source": "chart"
+ },
+ "C": {
+  "frets": [
+   -1,
+   3,
+   2,
+   0,
+   1,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "C11": {
+  "frets": [
+   -1,
+   3,
+   0,
+   3,
+   3,
+   1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "C5": {
+  "frets": [
+   -1,
+   3,
+   5,
+   5,
+   -1,
+   -1
+  ],
+  "base": 2,
+  "source": "chart"
+ },
+ "C6": {
+  "frets": [
+   -1,
+   3,
+   2,
+   2,
+   1,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "C7": {
+  "frets": [
+   -1,
+   3,
+   2,
+   3,
+   1,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "C7sus4": {
+  "frets": [
+   -1,
+   3,
+   3,
+   3,
+   1,
+   1
+  ],
+  "base": 1,
+  "source": "corrected",
+  "barre": {
+   "fret": 1,
+   "from": 4,
+   "to": 5
+  }
+ },
+ "C9": {
+  "frets": [
+   -1,
+   3,
+   2,
+   3,
+   3,
+   3
+  ],
+  "base": 1,
+  "source": "corrected"
+ },
+ "CMaj7": {
+  "frets": [
+   -1,
+   3,
+   2,
+   0,
+   0,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Cadd9": {
+  "frets": [
+   -1,
+   3,
+   0,
+   0,
+   1,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Caug": {
+  "frets": [
+   -1,
+   3,
+   2,
+   1,
+   1,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Cdim": {
+  "frets": [
+   -1,
+   3,
+   4,
+   2,
+   4,
+   -1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Cm": {
+  "frets": [
+   -1,
+   3,
+   5,
+   5,
+   4,
+   3
+  ],
+  "base": 2,
+  "source": "chart",
+  "barre": {
+   "fret": 3,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "Cm6": {
+  "frets": [
+   -1,
+   3,
+   1,
+   2,
+   1,
+   -1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Cm7": {
+  "frets": [
+   -1,
+   3,
+   5,
+   3,
+   4,
+   3
+  ],
+  "base": 2,
+  "source": "chart",
+  "barre": {
+   "fret": 3,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "Cm7b5": {
+  "frets": [
+   -1,
+   3,
+   4,
+   3,
+   4,
+   -1
+  ],
+  "base": 2,
+  "source": "chart"
+ },
+ "Cm9": {
+  "frets": [
+   -1,
+   3,
+   1,
+   3,
+   3,
+   -1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Csus2": {
+  "frets": [
+   -1,
+   3,
+   0,
+   0,
+   1,
+   3
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Csus4": {
+  "frets": [
+   -1,
+   3,
+   3,
+   0,
+   1,
+   1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "D#": {
+  "frets": [
+   -1,
+   6,
+   8,
+   8,
+   8,
+   6
+  ],
+  "base": 5,
+  "source": "chart",
+  "barre": {
+   "fret": 6,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "D#11": {
+  "frets": [
+   -1,
+   6,
+   6,
+   6,
+   6,
+   6
+  ],
+  "base": 5,
+  "source": "chart",
+  "barre": {
+   "fret": 6,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "D#13": {
+  "frets": [
+   -1,
+   6,
+   5,
+   6,
+   6,
+   8
+  ],
+  "base": 4,
+  "source": "chart"
+ },
+ "D#5": {
+  "frets": [
+   -1,
+   6,
+   8,
+   8,
+   -1,
+   -1
+  ],
+  "base": 5,
+  "source": "chart"
+ },
+ "D#6": {
+  "frets": [
+   -1,
+   -1,
+   1,
+   3,
+   1,
+   3
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 1,
+   "from": 2,
+   "to": 5
+  }
+ },
+ "D#7": {
+  "frets": [
+   -1,
+   -1,
+   1,
+   3,
+   2,
+   3
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "D#7sus4": {
+  "frets": [
+   -1,
+   6,
+   6,
+   6,
+   4,
+   4
+  ],
+  "base": 3,
+  "source": "chart"
+ },
+ "D#9": {
+  "frets": [
+   -1,
+   6,
+   5,
+   6,
+   6,
+   -1
+  ],
+  "base": 4,
+  "source": "chart"
+ },
+ "D#Maj7": {
+  "frets": [
+   -1,
+   -1,
+   1,
+   3,
+   3,
+   3
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "D#add9": {
+  "frets": [
+   -1,
+   6,
+   8,
+   8,
+   6,
+   6
+  ],
+  "base": 5,
+  "source": "chart",
+  "barre": {
+   "fret": 6,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "D#aug": {
+  "frets": [
+   -1,
+   6,
+   5,
+   4,
+   4,
+   -1
+  ],
+  "base": 3,
+  "source": "chart"
+ },
+ "D#dim": {
+  "frets": [
+   -1,
+   6,
+   7,
+   5,
+   7,
+   -1
+  ],
+  "base": 4,
+  "source": "chart"
+ },
+ "D#m": {
+  "frets": [
+   -1,
+   6,
+   8,
+   8,
+   7,
+   6
+  ],
+  "base": 5,
+  "source": "chart",
+  "barre": {
+   "fret": 6,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "D#m6": {
+  "frets": [
+   -1,
+   -1,
+   1,
+   3,
+   1,
+   2
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 1,
+   "from": 2,
+   "to": 5
+  }
+ },
+ "D#m7": {
+  "frets": [
+   -1,
+   -1,
+   1,
+   3,
+   2,
+   2
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "D#m7b5": {
+  "frets": [
+   -1,
+   6,
+   7,
+   6,
+   7,
+   -1
+  ],
+  "base": 5,
+  "source": "chart"
+ },
+ "D#sus2": {
+  "frets": [
+   -1,
+   -1,
+   1,
+   3,
+   4,
+   1
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 1,
+   "from": 2,
+   "to": 5
+  }
+ },
+ "D#sus4": {
+  "frets": [
+   -1,
+   6,
+   8,
+   8,
+   9,
+   6
+  ],
+  "base": 5,
+  "source": "chart",
+  "barre": {
+   "fret": 6,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "D": {
+  "frets": [
+   -1,
+   -1,
+   0,
+   2,
+   3,
+   2
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "D11": {
+  "frets": [
+   -1,
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "base": 4,
+  "source": "chart",
+  "barre": {
+   "fret": 5,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "D13": {
+  "frets": [
+   10,
+   -1,
+   10,
+   9,
+   7,
+   7
+  ],
+  "base": 6,
+  "source": "chart"
+ },
+ "D5": {
+  "frets": [
+   -1,
+   5,
+   7,
+   7,
+   -1,
+   -1
+  ],
+  "base": 4,
+  "source": "chart"
+ },
+ "D6": {
+  "frets": [
+   -1,
+   -1,
+   0,
+   2,
+   0,
+   2
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "D7": {
+  "frets": [
+   -1,
+   -1,
+   0,
+   2,
+   1,
+   2
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "D7sus4": {
+  "frets": [
+   -1,
+   -1,
+   0,
+   2,
+   1,
+   3
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "D9": {
+  "frets": [
+   -1,
+   -1,
+   0,
+   2,
+   1,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "DMaj7": {
+  "frets": [
+   -1,
+   -1,
+   0,
+   2,
+   2,
+   2
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Dadd9": {
+  "frets": [
+   -1,
+   5,
+   4,
+   2,
+   3,
+   0
+  ],
+  "base": 2,
+  "source": "chart"
+ },
+ "Daug": {
+  "frets": [
+   -1,
+   -1,
+   0,
+   3,
+   3,
+   2
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Ddim": {
+  "frets": [
+   -1,
+   -1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Dm": {
+  "frets": [
+   -1,
+   -1,
+   0,
+   2,
+   3,
+   1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Dm6": {
+  "frets": [
+   -1,
+   -1,
+   0,
+   2,
+   0,
+   1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Dm7": {
+  "frets": [
+   -1,
+   -1,
+   0,
+   2,
+   1,
+   1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Dm9": {
+  "frets": [
+   -1,
+   5,
+   3,
+   5,
+   5,
+   -1
+  ],
+  "base": 2,
+  "source": "chart"
+ },
+ "Dsus2": {
+  "frets": [
+   -1,
+   -1,
+   0,
+   2,
+   3,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Dsus4": {
+  "frets": [
+   -1,
+   -1,
+   0,
+   2,
+   3,
+   3
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "E": {
+  "frets": [
+   0,
+   2,
+   2,
+   1,
+   0,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "E11": {
+  "frets": [
+   0,
+   2,
+   0,
+   2,
+   0,
+   2
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "E13": {
+  "frets": [
+   0,
+   -1,
+   0,
+   1,
+   2,
+   2
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "E5": {
+  "frets": [
+   0,
+   2,
+   2,
+   -1,
+   -1,
+   -1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "E6": {
+  "frets": [
+   0,
+   2,
+   2,
+   1,
+   2,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "E7": {
+  "frets": [
+   0,
+   2,
+   0,
+   1,
+   0,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "E7sus4": {
+  "frets": [
+   0,
+   2,
+   0,
+   2,
+   0,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "E9": {
+  "frets": [
+   0,
+   2,
+   0,
+   1,
+   0,
+   2
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "EMaj7": {
+  "frets": [
+   0,
+   2,
+   1,
+   1,
+   0,
+   -1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Eadd9": {
+  "frets": [
+   0,
+   2,
+   4,
+   1,
+   0,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Eaug": {
+  "frets": [
+   0,
+   3,
+   2,
+   1,
+   1,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Edim": {
+  "frets": [
+   0,
+   1,
+   2,
+   0,
+   2,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Em": {
+  "frets": [
+   0,
+   2,
+   2,
+   0,
+   0,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Em6": {
+  "frets": [
+   0,
+   2,
+   2,
+   0,
+   2,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Em7": {
+  "frets": [
+   0,
+   2,
+   2,
+   0,
+   3,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Em7b5": {
+  "frets": [
+   -1,
+   7,
+   8,
+   7,
+   8,
+   -1
+  ],
+  "base": 6,
+  "source": "chart"
+ },
+ "Esus2": {
+  "frets": [
+   0,
+   2,
+   2,
+   4,
+   5,
+   2
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Esus4": {
+  "frets": [
+   0,
+   2,
+   2,
+   2,
+   0,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "F#": {
+  "frets": [
+   2,
+   4,
+   4,
+   3,
+   2,
+   2
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 2,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "F#11": {
+  "frets": [
+   2,
+   4,
+   2,
+   4,
+   2,
+   4
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 2,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "F#13": {
+  "frets": [
+   2,
+   -1,
+   2,
+   3,
+   4,
+   4
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "F#5": {
+  "frets": [
+   2,
+   4,
+   4,
+   -1,
+   -1,
+   -1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "F#6": {
+  "frets": [
+   -1,
+   -1,
+   4,
+   3,
+   4,
+   2
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "F#7": {
+  "frets": [
+   2,
+   4,
+   2,
+   3,
+   2,
+   2
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 2,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "F#7sus4": {
+  "frets": [
+   2,
+   4,
+   2,
+   4,
+   2,
+   2
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 2,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "F#9": {
+  "frets": [
+   2,
+   1,
+   2,
+   3,
+   2,
+   4
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 1,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "F#Maj7": {
+  "frets": [
+   -1,
+   -1,
+   4,
+   3,
+   2,
+   1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "F#add9": {
+  "frets": [
+   -1,
+   -1,
+   4,
+   3,
+   2,
+   4
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "F#aug": {
+  "frets": [
+   -1,
+   -1,
+   4,
+   3,
+   3,
+   2
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "F#dim": {
+  "frets": [
+   -1,
+   6,
+   7,
+   5,
+   7,
+   -1
+  ],
+  "base": 4,
+  "source": "chart"
+ },
+ "F#m": {
+  "frets": [
+   2,
+   4,
+   4,
+   2,
+   2,
+   2
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 2,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "F#m6": {
+  "frets": [
+   2,
+   4,
+   4,
+   2,
+   4,
+   2
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 2,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "F#m7": {
+  "frets": [
+   2,
+   4,
+   2,
+   2,
+   2,
+   2
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 2,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "F#m7b5": {
+  "frets": [
+   2,
+   -1,
+   2,
+   2,
+   1,
+   -1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "F#m9": {
+  "frets": [
+   2,
+   4,
+   2,
+   2,
+   2,
+   4
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 2,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "F#sus2": {
+  "frets": [
+   2,
+   4,
+   4,
+   1,
+   -1,
+   -1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "F#sus4": {
+  "frets": [
+   2,
+   4,
+   4,
+   4,
+   2,
+   2
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 2,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "F": {
+  "frets": [
+   1,
+   3,
+   3,
+   2,
+   1,
+   1
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 1,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "F11": {
+  "frets": [
+   1,
+   3,
+   1,
+   3,
+   1,
+   3
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 1,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "F13": {
+  "frets": [
+   1,
+   0,
+   1,
+   2,
+   3,
+   3
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "F5": {
+  "frets": [
+   1,
+   3,
+   3,
+   -1,
+   -1,
+   -1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "F6": {
+  "frets": [
+   -1,
+   -1,
+   3,
+   2,
+   3,
+   1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "F7": {
+  "frets": [
+   1,
+   3,
+   1,
+   2,
+   1,
+   1
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 1,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "F7sus4": {
+  "frets": [
+   1,
+   3,
+   1,
+   3,
+   1,
+   1
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 1,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "F9": {
+  "frets": [
+   1,
+   3,
+   1,
+   2,
+   1,
+   3
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 1,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "FMaj7": {
+  "frets": [
+   -1,
+   -1,
+   3,
+   2,
+   1,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Fadd9": {
+  "frets": [
+   -1,
+   -1,
+   3,
+   2,
+   1,
+   3
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Faug": {
+  "frets": [
+   -1,
+   -1,
+   3,
+   2,
+   2,
+   1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Fdim": {
+  "frets": [
+   -1,
+   8,
+   9,
+   7,
+   9,
+   -1
+  ],
+  "base": 6,
+  "source": "chart"
+ },
+ "Fm": {
+  "frets": [
+   1,
+   3,
+   3,
+   1,
+   1,
+   1
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 1,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "Fm6": {
+  "frets": [
+   1,
+   3,
+   3,
+   1,
+   3,
+   1
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 1,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "Fm7": {
+  "frets": [
+   1,
+   3,
+   1,
+   1,
+   1,
+   1
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 1,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "Fm7b5": {
+  "frets": [
+   -1,
+   8,
+   9,
+   8,
+   9,
+   -1
+  ],
+  "base": 7,
+  "source": "chart"
+ },
+ "Fm9": {
+  "frets": [
+   -1,
+   8,
+   6,
+   8,
+   8,
+   -1
+  ],
+  "base": 5,
+  "source": "chart"
+ },
+ "Fsus2": {
+  "frets": [
+   -1,
+   8,
+   10,
+   10,
+   8,
+   8
+  ],
+  "base": 7,
+  "source": "chart",
+  "barre": {
+   "fret": 8,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "Fsus4": {
+  "frets": [
+   1,
+   3,
+   3,
+   3,
+   1,
+   1
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 1,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "G#": {
+  "frets": [
+   4,
+   6,
+   6,
+   5,
+   4,
+   4
+  ],
+  "base": 3,
+  "source": "chart",
+  "barre": {
+   "fret": 4,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "G#11": {
+  "frets": [
+   4,
+   6,
+   4,
+   6,
+   4,
+   6
+  ],
+  "base": 3,
+  "source": "chart",
+  "barre": {
+   "fret": 4,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "G#13": {
+  "frets": [
+   4,
+   -1,
+   4,
+   3,
+   1,
+   1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "G#5": {
+  "frets": [
+   4,
+   6,
+   6,
+   -1,
+   -1,
+   -1
+  ],
+  "base": 3,
+  "source": "chart"
+ },
+ "G#6": {
+  "frets": [
+   -1,
+   -1,
+   6,
+   5,
+   6,
+   4
+  ],
+  "base": 3,
+  "source": "chart"
+ },
+ "G#7": {
+  "frets": [
+   4,
+   6,
+   4,
+   5,
+   4,
+   4
+  ],
+  "base": 3,
+  "source": "chart",
+  "barre": {
+   "fret": 4,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "G#7sus4": {
+  "frets": [
+   4,
+   6,
+   4,
+   6,
+   4,
+   4
+  ],
+  "base": 3,
+  "source": "chart",
+  "barre": {
+   "fret": 4,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "G#9": {
+  "frets": [
+   4,
+   6,
+   4,
+   5,
+   4,
+   6
+  ],
+  "base": 3,
+  "source": "chart",
+  "barre": {
+   "fret": 4,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "G#Maj7": {
+  "frets": [
+   -1,
+   -1,
+   6,
+   5,
+   4,
+   3
+  ],
+  "base": 2,
+  "source": "chart"
+ },
+ "G#add9": {
+  "frets": [
+   4,
+   -1,
+   1,
+   3,
+   1,
+   4
+  ],
+  "base": 3,
+  "source": "corrected"
+ },
+ "G#aug": {
+  "frets": [
+   4,
+   3,
+   2,
+   1,
+   -1,
+   -1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "G#dim": {
+  "frets": [
+   -1,
+   5,
+   6,
+   4,
+   6,
+   4
+  ],
+  "base": 3,
+  "source": "chart",
+  "barre": {
+   "fret": 4,
+   "from": 3,
+   "to": 5
+  }
+ },
+ "G#m": {
+  "frets": [
+   4,
+   6,
+   6,
+   4,
+   4,
+   4
+  ],
+  "base": 3,
+  "source": "chart",
+  "barre": {
+   "fret": 4,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "G#m6": {
+  "frets": [
+   4,
+   6,
+   6,
+   4,
+   6,
+   4
+  ],
+  "base": 3,
+  "source": "chart",
+  "barre": {
+   "fret": 4,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "G#m7": {
+  "frets": [
+   4,
+   6,
+   4,
+   4,
+   4,
+   4
+  ],
+  "base": 3,
+  "source": "chart",
+  "barre": {
+   "fret": 4,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "G#m7b5": {
+  "frets": [
+   4,
+   -1,
+   4,
+   4,
+   3,
+   -1
+  ],
+  "base": 2,
+  "source": "chart"
+ },
+ "G#m9": {
+  "frets": [
+   4,
+   6,
+   4,
+   4,
+   4,
+   6
+  ],
+  "base": 3,
+  "source": "chart",
+  "barre": {
+   "fret": 4,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "G#sus2": {
+  "frets": [
+   4,
+   1,
+   1,
+   1,
+   4,
+   4
+  ],
+  "base": 1,
+  "source": "chart",
+  "barre": {
+   "fret": 1,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "G#sus4": {
+  "frets": [
+   4,
+   6,
+   6,
+   6,
+   4,
+   4
+  ],
+  "base": 3,
+  "source": "chart",
+  "barre": {
+   "fret": 4,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "G": {
+  "frets": [
+   3,
+   2,
+   0,
+   0,
+   3,
+   3
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "G11": {
+  "frets": [
+   3,
+   -1,
+   3,
+   2,
+   1,
+   1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "G13": {
+  "frets": [
+   3,
+   -1,
+   3,
+   2,
+   0,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "G5": {
+  "frets": [
+   3,
+   5,
+   5,
+   -1,
+   -1,
+   -1
+  ],
+  "base": 2,
+  "source": "chart"
+ },
+ "G6": {
+  "frets": [
+   3,
+   2,
+   0,
+   0,
+   0,
+   0
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "G7": {
+  "frets": [
+   3,
+   2,
+   0,
+   0,
+   0,
+   1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "G7sus4": {
+  "frets": [
+   3,
+   5,
+   3,
+   5,
+   3,
+   3
+  ],
+  "base": 2,
+  "source": "chart",
+  "barre": {
+   "fret": 3,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "G9": {
+  "frets": [
+   3,
+   5,
+   3,
+   4,
+   3,
+   5
+  ],
+  "base": 2,
+  "source": "chart",
+  "barre": {
+   "fret": 3,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "GMaj7": {
+  "frets": [
+   3,
+   2,
+   0,
+   0,
+   0,
+   2
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Gadd9": {
+  "frets": [
+   3,
+   0,
+   0,
+   0,
+   0,
+   3
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Gaug": {
+  "frets": [
+   3,
+   2,
+   1,
+   0,
+   0,
+   3
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Gdim": {
+  "frets": [
+   -1,
+   4,
+   5,
+   3,
+   5,
+   -1
+  ],
+  "base": 2,
+  "source": "chart"
+ },
+ "Gm": {
+  "frets": [
+   3,
+   5,
+   5,
+   3,
+   3,
+   3
+  ],
+  "base": 2,
+  "source": "chart",
+  "barre": {
+   "fret": 3,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "Gm6": {
+  "frets": [
+   3,
+   5,
+   5,
+   3,
+   5,
+   3
+  ],
+  "base": 2,
+  "source": "chart",
+  "barre": {
+   "fret": 3,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "Gm7": {
+  "frets": [
+   3,
+   5,
+   3,
+   3,
+   3,
+   3
+  ],
+  "base": 2,
+  "source": "chart",
+  "barre": {
+   "fret": 3,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "Gm7b5": {
+  "frets": [
+   3,
+   -1,
+   3,
+   3,
+   2,
+   -1
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Gm9": {
+  "frets": [
+   3,
+   5,
+   3,
+   3,
+   3,
+   5
+  ],
+  "base": 2,
+  "source": "chart",
+  "barre": {
+   "fret": 3,
+   "from": 0,
+   "to": 5
+  }
+ },
+ "Gsus2": {
+  "frets": [
+   3,
+   0,
+   0,
+   0,
+   3,
+   3
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "Gsus4": {
+  "frets": [
+   3,
+   3,
+   0,
+   0,
+   1,
+   3
+  ],
+  "base": 1,
+  "source": "chart"
+ },
+ "C#": {
+  "frets": [
+   -1,
+   4,
+   6,
+   6,
+   6,
+   4
+  ],
+  "base": 1,
+  "source": "added",
+  "barre": {
+   "fret": 4,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "C#m": {
+  "frets": [
+   -1,
+   4,
+   6,
+   6,
+   5,
+   4
+  ],
+  "base": 1,
+  "source": "added",
+  "barre": {
+   "fret": 4,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "C#7": {
+  "frets": [
+   -1,
+   4,
+   6,
+   4,
+   6,
+   4
+  ],
+  "base": 1,
+  "source": "added",
+  "barre": {
+   "fret": 4,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "C#m7": {
+  "frets": [
+   -1,
+   4,
+   6,
+   4,
+   5,
+   4
+  ],
+  "base": 1,
+  "source": "added",
+  "barre": {
+   "fret": 4,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "C#Maj7": {
+  "frets": [
+   -1,
+   4,
+   6,
+   5,
+   6,
+   4
+  ],
+  "base": 1,
+  "source": "added",
+  "barre": {
+   "fret": 4,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "C#sus2": {
+  "frets": [
+   -1,
+   4,
+   6,
+   6,
+   4,
+   4
+  ],
+  "base": 1,
+  "source": "added",
+  "barre": {
+   "fret": 4,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "C#sus4": {
+  "frets": [
+   -1,
+   4,
+   6,
+   6,
+   7,
+   4
+  ],
+  "base": 1,
+  "source": "added",
+  "barre": {
+   "fret": 4,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "C#7sus4": {
+  "frets": [
+   -1,
+   4,
+   6,
+   4,
+   7,
+   4
+  ],
+  "base": 1,
+  "source": "added",
+  "barre": {
+   "fret": 4,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "C#5": {
+  "frets": [
+   -1,
+   4,
+   6,
+   6,
+   -1,
+   -1
+  ],
+  "base": 1,
+  "source": "added"
+ },
+ "C#6": {
+  "frets": [
+   -1,
+   4,
+   3,
+   3,
+   2,
+   4
+  ],
+  "base": 1,
+  "source": "added",
+  "barre": {
+   "fret": 4,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "C#m6": {
+  "frets": [
+   -1,
+   4,
+   2,
+   3,
+   2,
+   4
+  ],
+  "base": 1,
+  "source": "added",
+  "barre": {
+   "fret": 4,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "C#9": {
+  "frets": [
+   -1,
+   4,
+   3,
+   4,
+   4,
+   4
+  ],
+  "base": 1,
+  "source": "added",
+  "barre": {
+   "fret": 4,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "C#m9": {
+  "frets": [
+   -1,
+   4,
+   2,
+   4,
+   4,
+   4
+  ],
+  "base": 1,
+  "source": "added",
+  "barre": {
+   "fret": 4,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "C#11": {
+  "frets": [
+   -1,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "base": 1,
+  "source": "added",
+  "barre": {
+   "fret": 4,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "C#add9": {
+  "frets": [
+   -1,
+   4,
+   3,
+   1,
+   4,
+   4
+  ],
+  "base": 1,
+  "source": "added",
+  "barre": {
+   "fret": 4,
+   "from": 1,
+   "to": 5
+  }
+ },
+ "C#aug": {
+  "frets": [
+   -1,
+   4,
+   3,
+   2,
+   2,
+   -1
+  ],
+  "base": 1,
+  "source": "added"
+ },
+ "C#dim": {
+  "frets": [
+   -1,
+   4,
+   5,
+   6,
+   5,
+   -1
+  ],
+  "base": 1,
+  "source": "added"
+ },
+ "C#m7b5": {
+  "frets": [
+   -1,
+   4,
+   5,
+   4,
+   5,
+   -1
+  ],
+  "base": 1,
+  "source": "added"
+ }
+}
